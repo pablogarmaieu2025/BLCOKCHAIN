@@ -52,7 +52,8 @@ a test environment. An Ethereum signing account is distinct from a Veil wallet.
 - app.py: integrated Student, Event scanner, Administrator and Evidence tabs.
 - tests/: contract and integrated regression suites.
 - veil-python/tests/: biometric and simulated ledger tests.
-- scripts/deploy.py: signed local rehearsal, optional explicit testnet deployment, seeding and public manifest.
+- scripts/deploy.py: signed local rehearsal, optional explicit testnet deployment, 
+- docs/VEIL_EXPLAINED.md: plain-language guide to the biometric pipeline, its limits and the flip-rate chart.seeding and public manifest.
 - scripts/calibration.py: synthetic random-projection experiment.
 - docs/BIOMETRIC_CALIBRATION.md and docs/CONTRIBUTIONS.md: mathematical analysis and provenance.
 - docs/TOKENOMICS.md and docs/THREAT_MODEL.md: design and explicit limitations.
