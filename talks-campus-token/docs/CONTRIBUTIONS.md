@@ -24,3 +24,7 @@ provenance record, not a substitute for individual contribution reporting.
 Acknowledge ChatGPT use and relevant prompts/output according to the syllabus.
 No actual testnet deployment, explorer verification or real biometric security
 evaluation is claimed by this change.
+- Biometric documentation (branch biometric-docs): plain-language Veil explainer
+  (docs/VEIL_EXPLAINED.md, with an inline flip-rate chart) and a chart script
+  (scripts/plot_calibration.py). AI-assisted (Claude); figures come from
+  the existing calibration script and a synthetic Veil run. Author to confirm.
