@@ -1,7 +1,7 @@
-# Veil × talks. V2.1
+# Veil × talks. — consolidated release candidate
 
 A classroom prototype for authenticated campus participation and programmable
-rewards. Original V1 remains on main. This branch integrates both team prototypes.
+rewards. Original V1 remains in Git history. This release candidate integrates both team prototypes.
 
 ## Run locally (Python 3.12, Node 20 recommended)
 
@@ -54,6 +54,7 @@ a test environment. An Ethereum signing account is distinct from a Veil wallet.
 - veil-python/tests/: biometric and simulated ledger tests.
 - scripts/deploy.py: signed local rehearsal, optional explicit testnet deployment, seeding and public manifest.
 - scripts/calibration.py: synthetic random-projection experiment.
+- docs/VEIL_EXPLAINED.md: plain-language guide to the biometric pipeline, its limits and the flip-rate chart.
 - docs/BIOMETRIC_CALIBRATION.md and docs/CONTRIBUTIONS.md: mathematical analysis and provenance.
 - docs/TOKENOMICS.md and docs/THREAT_MODEL.md: design and explicit limitations.
 
@@ -105,7 +106,9 @@ Sessions 10–12: shared institutional state, protocol-market fit, and admin gov
 Compare with SQL and ordinary points. Do not claim decentralization or biometric
 security solely because blockchain/encryption are used.
 
-## Status and acknowledgement
+## Release status and acknowledgement
+
+The V2.1 baseline (7e2e840) passed 41 tests on a Mac and in GitHub CI, including signed local deployment. Later changes require separate validation. The 1,000,000 lifetime cap, 100 TALK standard reward, and example perk prices are prototype parameters pending group economic review. No real ETH is required. Public testnet deployment is optional and not yet demonstrated.
 
 V2.1 builds on V1, the tested V2 and the teammate's independent merge.
 See docs/CONTRIBUTIONS.md for provenance and AI-assistance disclosure.

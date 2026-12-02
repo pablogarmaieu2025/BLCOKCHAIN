@@ -24,3 +24,24 @@ provenance record, not a substitute for individual contribution reporting.
 Acknowledge ChatGPT use and relevant prompts/output according to the syllabus.
 No actual testnet deployment, explorer verification or real biometric security
 evaluation is claimed by this change.
+- Biometric documentation (branch biometric-docs): plain-language Veil explainer
+  (docs/VEIL_EXPLAINED.md, with an inline flip-rate chart) and a chart script
+  (scripts/plot_calibration.py). AI-assisted (Claude); figures come from
+  the existing calibration script and a synthetic Veil run. Rastin (identified in the team conversation; PR #2).
+
+## Individual contribution confirmation (2 December 2026)
+
+Confirmed or reported in team messages; group members should check and expand this before submission.
+
+| Member | Work evidenced or reported | Status |
+|---|---|---|
+| Pablo | Repository audit, AI-assisted V2/V2.1 implementation and coordination; local testing and signed rehearsal | Baseline verified |
+| Noa Keseric | Joint integration and project coordination; independent merged archive credited at team level | Individual file authorship to confirm |
+| Luca Sela | Redesigned Streamlit UI and presentation of on-chain state; supplied veil-ui-redesign.zip | Received, release integration pending |
+| Rastin | Biometric explainer and projection plot, PR #2; Claude-assisted | Integrated in release candidate with accuracy edits |
+| Luis | Tokenomics with Carlos | Document pending |
+| Carlos | Tokenomics with Luis | Document pending |
+| Victor | Deployment work, as reported in group chat | Public deployment evidence not received |
+| Gimeno | Presentation preparation and release checklist | Slides pending |
+
+AI disclosure: ChatGPT assisted in reviewing the initial source and pitch against course material, implementing contract and UI corrections, writing tests, generating the synthetic projection experiment and drafting documentation. Rastin's PR explicitly acknowledges Claude Code; other members should record their own AI tools, representative prompts, outputs used, and independent verification. This is not a claim that AI-generated code was independently authored by students. Attach the course-required disclosure before submission.

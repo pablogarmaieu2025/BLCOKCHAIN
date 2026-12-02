@@ -1,5 +1,7 @@
 # Projection distortion — synthetic analysis (V2.1)
 
+Plain-language companion: [VEIL_EXPLAINED.md](VEIL_EXPLAINED.md).
+
 The teammate's 25 November archive identified the threshold distortion problem
 and reported approximately 14–21% decision flips for distances 0.55–0.65.
 This document extends that observation, not a reproduction of their unspecified
