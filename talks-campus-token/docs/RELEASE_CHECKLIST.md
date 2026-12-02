@@ -5,7 +5,8 @@
 - [x] Integrate Luca's supplied UI, preserve hardened backend, correct security claims and add UI tests.
 - [x] GitHub CI validated all 50 tests, including seven UI page renders, at 2cfdf30 (push and PR runs).
 - [ ] Complete manual redesigned browser walkthrough and capture screenshots.
-- [ ] Receive Luis/Carlos tokenomics document; reconcile agreed numbers with code, UI, slides and docs.
+- [x] Receive Luis/Carlos tokenomics document (2 December); integrate and reconcile with current code and catalogue.
+- [ ] Confirm pilot policy and presentation wording: proposed 200/day, 600/month and non-transferability are NOT implemented; no contract changes made. Align slides with the documented distinction.
 - [ ] Confirm each person's contribution and AI disclosure.
 - [x] Record consolidated candidate CI: 50 passed, 1 warning in 37.93s; signed smoke passed. See [CI run](https://github.com/pablogarmaieu2025/BLCOKCHAIN/actions/runs/46865206114).
 - [ ] Revalidate if code or economic parameters change; final release sign-off.

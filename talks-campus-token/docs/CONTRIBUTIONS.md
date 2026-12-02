@@ -41,9 +41,11 @@ Confirmed or reported in team messages; group members should check and expand th
 | Noa Keseric | Joint integration and project coordination; independent merged archive credited at team level | Individual file authorship to confirm |
 | Luca Sela | Redesigned Streamlit UI and presentation of on-chain state; supplied veil-ui-redesign.zip | Integrated from supplied ZIP; 50-test CI passed, manual browser walkthrough pending |
 | Rastin | Biometric explainer and projection plot, PR #2; Claude-assisted | Integrated in release candidate with accuracy edits |
-| Luis | Tokenomics with Carlos | Document pending |
-| Carlos | Tokenomics with Luis | Document pending |
+| Luis | Tokenomics analysis with Carlos: utility, supply, reward and perk policy, KPIs, funding, fairness and governance | 12-page PDF received 2 December; analysis integrated in docs/TOKENOMICS.md |
+| Carlos | Tokenomics analysis with Luis: utility, supply, reward and perk policy, KPIs, funding, fairness and governance | 12-page PDF received 2 December; analysis integrated in docs/TOKENOMICS.md |
 | Victor | Deployment work, as reported in group chat | Public deployment evidence not received |
 | Gimeno | Presentation preparation and release checklist | Slides pending |
 
 AI disclosure: ChatGPT assisted in reviewing the initial source and pitch against course material, implementing contract and UI corrections, writing tests, generating the synthetic projection experiment and drafting documentation. Rastin's PR explicitly acknowledges Claude Code; other members should record their own AI tools, representative prompts, outputs used, and independent verification. This is not a claim that AI-generated code was independently authored by students. Attach the course-required disclosure before submission.
+
+Luis and Carlos's TALK_Tokenomics.pdf was consolidated into TOKENOMICS.md with AI-assisted consistency review. Their proposed 200 TALK/day, 600 TALK/month and non-transferability are distinguished from executable settings. Individual split and AI-use details remain for the authors to confirm.
