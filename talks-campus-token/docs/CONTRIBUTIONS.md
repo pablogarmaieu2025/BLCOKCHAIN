@@ -15,8 +15,10 @@
 - V2.1: AI-assisted adaptation of the teammate's deployment and verification
   tooling to the hardened V2 contracts, separate signing roles, receipt
   evidence, two additional integration regressions and synthetic projection
-  experiment. The original contracts and original UI flow are retained.
-  New EVM and deployment tests require execution on the group's environment.
+  experiment. The hardened V2 contracts and original UI flow were retained at V2.1.
+  The 41 tests and signed local rehearsal passed on Pablo's Mac and GitHub CI.
+- Consolidated release: Luca's seven-page UI and Rastin's explainer integrated.
+  GitHub push and pull request workflows passed all 50 tests at 2cfdf30.
 
 Names are not inferred from filenames or accounts. The team should confirm
 individual authorship and credit before submission. This is a technical
@@ -37,7 +39,7 @@ Confirmed or reported in team messages; group members should check and expand th
 |---|---|---|
 | Pablo | Repository audit, AI-assisted V2/V2.1 implementation and coordination; local testing and signed rehearsal | Baseline verified |
 | Noa Keseric | Joint integration and project coordination; independent merged archive credited at team level | Individual file authorship to confirm |
-| Luca Sela | Redesigned Streamlit UI and presentation of on-chain state; supplied veil-ui-redesign.zip | Integrated from supplied ZIP, with accuracy and UI-state corrections; release validation pending |
+| Luca Sela | Redesigned Streamlit UI and presentation of on-chain state; supplied veil-ui-redesign.zip | Integrated from supplied ZIP; 50-test CI passed, manual browser walkthrough pending |
 | Rastin | Biometric explainer and projection plot, PR #2; Claude-assisted | Integrated in release candidate with accuracy edits |
 | Luis | Tokenomics with Carlos | Document pending |
 | Carlos | Tokenomics with Luis | Document pending |

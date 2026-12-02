@@ -71,6 +71,8 @@ a test environment. An Ethereum signing account is distinct from a Veil wallet.
 - docs/VEIL_EXPLAINED.md: plain-language guide to the biometric pipeline, its limits and the flip-rate chart.
 - docs/BIOMETRIC_CALIBRATION.md and docs/CONTRIBUTIONS.md: mathematical analysis and provenance.
 - docs/TOKENOMICS.md and docs/THREAT_MODEL.md: design and explicit limitations.
+- docs/DEMO_GUIDE.md: presentation walkthrough and technical questions.
+- docs/RELEASE_CHECKLIST.md: validated and pending release tasks.
 
 ## Signed deployment rehearsal (no public transactions)
 
@@ -122,7 +124,7 @@ security solely because blockchain/encryption are used.
 
 ## Release status and acknowledgement
 
-The V2.1 baseline (7e2e840) passed 41 tests on a Mac and in GitHub CI, including signed local deployment. The redesigned UI adds 9 tests (50 defined in total); the exact release commit must pass CI and local browser walkthrough before submission. The 1,000,000 lifetime cap, 100 TALK standard reward, and example perk prices are prototype parameters pending group economic review. No real ETH is required. Public testnet deployment is optional and not yet demonstrated.
+The V2.1 baseline (7e2e840) passed 41 tests on a Mac and in GitHub CI, including signed local deployment. The redesigned UI added nine tests. All 50 passed on GitHub Actions at commit 2cfdf30 (both push and pull request workflows), including seven page-render checks. The signed local rehearsal and calibration script also passed. Complete a manual browser walkthrough before submission. Subsequent code or economic changes need revalidation. The 1,000,000 lifetime cap, 100 TALK standard reward, and example perk prices are prototype parameters pending group economic review. No real ETH is required. Public testnet deployment is optional and not yet demonstrated.
 
 V2.1 builds on V1, the tested V2 and the teammate's independent merge.
 See docs/CONTRIBUTIONS.md for provenance and AI-assistance disclosure.

@@ -3,11 +3,13 @@
 - [x] V2.1 baseline: 41 passing tests, signed local smoke, CI success at 7e2e840.
 - [x] Review and integrate Rastin's biometric documentation and graph script, correct overclaims.
 - [x] Integrate Luca's supplied UI, preserve hardened backend, correct security claims and add UI tests.
-- [ ] Validate redesigned browser interaction and exact release commit (50 tests defined).
+- [x] GitHub CI validated all 50 tests, including seven UI page renders, at 2cfdf30 (push and PR runs).
+- [ ] Complete manual redesigned browser walkthrough and capture screenshots.
 - [ ] Receive Luis/Carlos tokenomics document; reconcile agreed numbers with code, UI, slides and docs.
 - [ ] Confirm each person's contribution and AI disclosure.
-- [ ] Record CI and local demo results for the exact final commit.
-- [ ] Update PR #1 and merge to main only when the release candidate is validated.
+- [x] Record consolidated candidate CI: 50 passed, 1 warning in 37.93s; signed smoke passed. See [CI run](https://github.com/pablogarmaieu2025/BLCOKCHAIN/actions/runs/46865206114).
+- [ ] Revalidate if code or economic parameters change; final release sign-off.
+- [ ] Merge PR #1 into main after team sign-off; current description records validated code and pending decisions.
 - [ ] Optional: deploy on Base Sepolia with free test ETH and verify source on BaseScan. Never buy or send real ETH.
 - [ ] Final presentation: explain why blockchain and token are needed, economics, biometric limitations, oracle trust, and evidence. Rehearse with synthetic data; no real faces or personal IDs.
 
