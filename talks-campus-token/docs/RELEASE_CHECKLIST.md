@@ -2,7 +2,8 @@
 
 - [x] V2.1 baseline: 41 passing tests, signed local smoke, CI success at 7e2e840.
 - [x] Review and integrate Rastin's biometric documentation and graph script, correct overclaims.
-- [ ] Integrate Luca's supplied UI and run browser/Streamlit interaction checks.
+- [x] Integrate Luca's supplied UI, preserve hardened backend, correct security claims and add UI tests.
+- [ ] Validate redesigned browser interaction and exact release commit (50 tests defined).
 - [ ] Receive Luis/Carlos tokenomics document; reconcile agreed numbers with code, UI, slides and docs.
 - [ ] Confirm each person's contribution and AI disclosure.
 - [ ] Record CI and local demo results for the exact final commit.

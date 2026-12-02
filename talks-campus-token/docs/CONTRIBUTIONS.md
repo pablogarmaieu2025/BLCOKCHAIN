@@ -37,7 +37,7 @@ Confirmed or reported in team messages; group members should check and expand th
 |---|---|---|
 | Pablo | Repository audit, AI-assisted V2/V2.1 implementation and coordination; local testing and signed rehearsal | Baseline verified |
 | Noa Keseric | Joint integration and project coordination; independent merged archive credited at team level | Individual file authorship to confirm |
-| Luca Sela | Redesigned Streamlit UI and presentation of on-chain state; supplied veil-ui-redesign.zip | Received, release integration pending |
+| Luca Sela | Redesigned Streamlit UI and presentation of on-chain state; supplied veil-ui-redesign.zip | Integrated from supplied ZIP, with accuracy and UI-state corrections; release validation pending |
 | Rastin | Biometric explainer and projection plot, PR #2; Claude-assisted | Integrated in release candidate with accuracy edits |
 | Luis | Tokenomics with Carlos | Document pending |
 | Carlos | Tokenomics with Luis | Document pending |

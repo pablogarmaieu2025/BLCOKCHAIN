@@ -22,14 +22,27 @@ Windows: activate .venv using the platform-specific activation script.
 The app is a trusted, ephemeral classroom simulation with synthetic identities.
 Do not upload faces or use real funds. No public deployment is claimed.
 
-## Classroom walkthrough
+## Classroom walkthrough (redesigned UI)
 
-The CLI and Streamlit each start their own fresh local chain. In the app, open
-Event scanner, select Sara and SG debate, then Authenticate and check in (100 TALK).
-Repeat the same event (0 extra), then scan Climate talk (200 total). Open Student
-and redeem the priority ticket (0 balance, 49 remaining). Evidence shows 200 minted,
-200 burned and 0 outstanding if no other rewards were issued. In Administrator,
-revoke Sara and attempt another scan: no reward. Reset clears this local session.
+The CLI and Streamlit each start their own fresh local chain. Open the redesigned
+seven-page interface with `streamlit run app.py` from this directory. The sidebar
+selects a synthetic student and a page; it is not login or access control.
+
+1. Home: explain the campus participation problem and the synthetic demo scope.
+2. Veil check-in: select Sara and SG debate, authenticate (100 TALK).
+3. Repeat the same event (0 extra), then scan Climate talk (200 total).
+4. My pass: balance 200, reputation 2; Rewards: redeem the priority ticket.
+5. Blockchain evidence: 200 minted, 200 burned, 0 outstanding and 49 tickets left
+   if no other transactions have occurred. Show actual local receipt hashes.
+6. Admin: revoke Sara and attempt Hackathon check-in; no reward.
+7. Reset demo in the sidebar for a fresh local chain.
+
+Events and rewards are illustrative, not confirmed campus partnerships. Prices
+and balances are read from contracts; names and event descriptions are display
+metadata. Extra UI inventory is 200 coffees (50 TALK each), 30 study rooms
+(100 each), and 20 hoodies (300 each). These are proposed demo parameters,
+not the final economic policy. The signed CLI smoke rehearsal remains separate.
+The UI deliberately uses synthetic vectors only, no camera or real biometrics.
 
 ## Architecture
 
@@ -49,7 +62,8 @@ a test environment. An Ethereum signing account is distinct from a Veil wallet.
 - veil-python/veil/: the biometric group's packaged experimental implementation.
 - demo.py: integrated CLI entry point.
 - gateway/demo_campus.py: uniquely named shared synthetic campus fixture.
-- app.py: integrated Student, Event scanner, Administrator and Evidence tabs.
+- app.py and ui/: Luca's redesigned seven-page interface, corrected security claims, contract-backed event/reward views and synthetic authentication trace.
+- tests/test_ui.py: read-model regressions and seven Streamlit AppTest page-render checks.
 - tests/: contract and integrated regression suites.
 - veil-python/tests/: biometric and simulated ledger tests.
 - scripts/deploy.py: signed local rehearsal, optional explicit testnet deployment, seeding and public manifest.
@@ -108,7 +122,7 @@ security solely because blockchain/encryption are used.
 
 ## Release status and acknowledgement
 
-The V2.1 baseline (7e2e840) passed 41 tests on a Mac and in GitHub CI, including signed local deployment. Later changes require separate validation. The 1,000,000 lifetime cap, 100 TALK standard reward, and example perk prices are prototype parameters pending group economic review. No real ETH is required. Public testnet deployment is optional and not yet demonstrated.
+The V2.1 baseline (7e2e840) passed 41 tests on a Mac and in GitHub CI, including signed local deployment. The redesigned UI adds 9 tests (50 defined in total); the exact release commit must pass CI and local browser walkthrough before submission. The 1,000,000 lifetime cap, 100 TALK standard reward, and example perk prices are prototype parameters pending group economic review. No real ETH is required. Public testnet deployment is optional and not yet demonstrated.
 
 V2.1 builds on V1, the tested V2 and the teammate's independent merge.
 See docs/CONTRIBUTIONS.md for provenance and AI-assistance disclosure.
