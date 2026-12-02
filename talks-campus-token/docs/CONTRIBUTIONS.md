@@ -44,7 +44,7 @@ Confirmed or reported in team messages; group members should check and expand th
 | Luis | Tokenomics analysis with Carlos: utility, supply, reward and perk policy, KPIs, funding, fairness and governance | 12-page PDF received 2 December; analysis integrated in docs/TOKENOMICS.md |
 | Carlos | Tokenomics analysis with Luis: utility, supply, reward and perk policy, KPIs, funding, fairness and governance | 12-page PDF received 2 December; analysis integrated in docs/TOKENOMICS.md |
 | Victor | Deployment work, as reported in group chat | Public deployment evidence not received |
-| Gimeno | Presentation preparation and release checklist | Slides pending |
+| Gimeno | Contributed to project architecture, assisted in running tests to verify the correctness of values and expected results, and worked on presentation preparation and the release checklist | Architecture and testing contributions reported by the team; slides pending |
 
 AI disclosure: ChatGPT assisted in reviewing the initial source and pitch against course material, implementing contract and UI corrections, writing tests, generating the synthetic projection experiment and drafting documentation. Rastin's PR explicitly acknowledges Claude Code; other members should record their own AI tools, representative prompts, outputs used, and independent verification. This is not a claim that AI-generated code was independently authored by students. Attach the course-required disclosure before submission.
 
